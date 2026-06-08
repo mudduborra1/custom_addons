@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+
+attendance_template_user,attendance.template.user,model_attendance_template,custom_hr_attendance.group_attendance_user,1,0,0,0
+attendance_template_manager,attendance.template.manager,model_attendance_template,custom_hr_attendance.group_attendance_manager,1,1,1,1
+
+attendance_batch_user,attendance.batch.user,model_attendance_batch,custom_hr_attendance.group_attendance_user,1,0,0,0
+attendance_batch_manager,attendance.batch.manager,model_attendance_batch,custom_hr_attendance.group_attendance_manager,1,1,1,1
+
+attendance_batch_line_user,attendance.batch.line.user,model_attendance_batch_line,custom_hr_attendance.group_attendance_user,1,0,0,0
+attendance_batch_line_manager,attendance.batch.line.manager,model_attendance_batch_line,custom_hr_attendance.group_attendance_manager,1,1,1,1

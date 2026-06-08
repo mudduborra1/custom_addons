@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- List View -->
+    <record id="attendance_template_list" model="ir.ui.view">
+        <field name="name">attendance.template.list</field>
+        <field name="model">attendance.template</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="allow_batch"/>
+                <field name="allow_manual"/>
+                <field name="allow_biometric"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Form View -->
+    <record id="attendance_template_form" model="ir.ui.view">
+        <field name="name">attendance.template.form</field>
+        <field name="model">attendance.template</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+
+                    <group>
+                        <field name="name"/>
+                        <field name="active"/>
+                        <field name="company_id"/>
+                    </group>
+
+                    <group string="Attendance Sources">
+                        <field name="allow_batch"/>
+                        <field name="allow_manual"/>
+                        <field name="allow_biometric"/>
+                    </group>
+
+                    <group string="Features">
+                        <field name="use_shift"/>
+                        <field name="use_department"/>
+                        <field name="use_location"/>
+                        <field name="use_project"/>
+                        <field name="use_remarks"/>
+                        <field name="use_overtime"/>
+                        <field name="use_late_entry"/>
+                        <field name="use_early_exit"/>
+                    </group>
+
+                    <group>
+                        <field name="notes"/>
+                    </group>
+
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Action -->
+    <record id="attendance_template_action"
+            model="ir.actions.act_window">
+        <field name="name">Attendance Templates</field>
+        <field name="res_model">attendance.template</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+</odoo>

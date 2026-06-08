@@ -1,0 +1,18 @@
+<odoo>
+    <record id="view_employee_form_qr" model="ir.ui.view">
+        <field name="name">hr.employee.form.qr</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form"/>
+
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+
+                <group string="QR Attendance">
+                    <field name="qr_code"/>
+                    <field name="qr_image" widget="image"/>
+                </group>
+
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,51 @@
+<record id="attendance_batch_form"
+        model="ir.ui.view">
+
+    <field name="name">
+        attendance.batch.form
+    </field>
+
+    <field name="model">
+        attendance.batch
+    </field>
+
+    <field name="arch" type="xml">
+
+        <form>
+
+            <sheet>
+
+                <group>
+                    <field name="name"/>
+                    <field name="attendance_date"/>
+                    <field name="department_id"/>
+                    <field name="state"/>
+                </group>
+
+                <notebook>
+
+                    <page string="Employees">
+
+                        <field name="line_ids">
+
+                            <list editable="bottom">
+
+                                <field name="employee_id"/>
+                                <field name="status"/>
+                                <field name="remarks"/>
+
+                            </list>
+
+                        </field>
+
+                    </page>
+
+                </notebook>
+
+            </sheet>
+
+        </form>
+
+    </field>
+
+</record>

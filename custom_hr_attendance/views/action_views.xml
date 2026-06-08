@@ -1,0 +1,16 @@
+<record id="attendance_template_action"
+        model="ir.actions.act_window">
+
+    <field name="name">
+        Attendance Templates
+    </field>
+
+    <field name="res_model">
+        attendance.template
+    </field>
+
+    <field name="view_mode">
+        list,form
+    </field>
+
+</record>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="attendance_batch_list"
+            model="ir.ui.view">
+
+        <field name="name">
+            attendance.batch.list
+        </field>
+
+        <field name="model">
+            attendance.batch
+        </field>
+
+        <field name="arch" type="xml">
+
+            <list>
+                <field name="name"/>
+                <field name="attendance_date"/>
+                <field name="department_id"/>
+                <field name="total_employees"/>
+                <field name="total_present"/>
+                <field name="state"/>
+            </list>
+
+        </field>
+
+    </record>
+
+</odoo>

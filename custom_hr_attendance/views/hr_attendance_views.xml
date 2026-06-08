@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_hr_attendance_list_custom"
+            model="ir.ui.view">
+
+        <field name="name">
+            hr.attendance.list.custom
+        </field>
+
+        <field name="model">
+            hr.attendance
+        </field>
+
+        <field name="arch" type="xml">
+            <list>
+                <field name="employee_id"/>
+                <field name="check_in"/>
+                <field name="check_out"/>
+                <field name="source"/>
+                <field name="attendance_status"/>
+            </list>
+        </field>
+
+    </record>
+
+</odoo>

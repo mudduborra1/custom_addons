@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem
+        id="attendance_root_menu"
+        name="Attendance"
+        sequence="10"/>
+
+    <menuitem
+        id="attendance_configuration_menu"
+        name="Configuration"
+        parent="attendance_root_menu"/>
+
+</odoo>
